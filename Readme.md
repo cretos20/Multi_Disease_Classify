@@ -2,7 +2,7 @@
 
 ## Test Out The App
 
-Deloyed App: <a href="https://diseasesprediction.streamlit.app/">App Link</a>
+Deloyed App: <a href="https://multidiseaseclassify.streamlit.app/">App Link</a>
 
 ## Overview
 
